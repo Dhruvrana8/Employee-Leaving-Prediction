@@ -1,0 +1,68 @@
+# Operating System and IDE specific files
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.bak
+*~
+
+# Python specific files
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Machine Learning specific files
+# Datasets (raw, processed, etc.)
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Model artifacts (trained models, checkpoints, etc.)
+models/
+checkpoints/
+*.pkl
+*.pth
+*.pt
+*.h5
+*.onnx
+*.pb
+*.tflite
+*.ckpt
+
+# Experiment logs and results
+logs/
+results/
+outputs/
+tensorboard/
+mlruns/ # For MLflow
+
+# Large files that should not be versioned
+*.csv.zip
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Jupyter Notebook specific outputs
+*.html
+*.pdf
+*.log
+*.out
+
+# Configuration files that might contain sensitive information or be environment-specific
+config/local_config.py
+credentials.json
+secrets.yaml
+
+# Temporary files
+tmp/
+temp/
